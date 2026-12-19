@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e9">
+  <meta name="color-scheme" content="light">
+  <title>Mohammad Mahdi Aghaei — Android &amp; Cross-Platform Developer</title>
+  <meta name="description" content="Mobile apps by Mohammad Mahdi Aghaei, an Android and cross-platform developer in Mashhad. Explore Kotlib, LUMIO and Online Course.">
+  <meta name="author" content="Mohammad Mahdi Aghaei">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohammad Mahdi Aghaei · Pocket Lab">
+  <meta property="og:description" content="Android, Kotlin Multiplatform and Flutter projects. A closer look at the interfaces, code and hardware behind them.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const requested = new URLSearchParams(location.search).get('lang');
+      let saved;
+      try { saved = localStorage.getItem('pocket-lab-language') } catch {}
+      root.lang = (requested || saved) === 'fa' ? 'fa' : 'en';
+      root.dir = root.lang === 'fa' ? 'rtl' : 'ltr';
+      root.className = 'js';
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work"><span class="en">Skip to projects</span><span class="fa">رفتن به پروژه‌ها</span></a>
+  <header class="mast wrap">
+    <a class="brand" dir="ltr" href="#top" aria-label="mmdpuff">mmdpuff<i aria-hidden="true"></i></a>
+    <div class="tools">
+      <nav class="navigation" id="navigation" aria-label="Main" data-label="Main|منوی اصلی">
+        <a href="#work"><span class="en">Work</span><span class="fa">پروژه‌ها</span></a>
+        <a href="#about"><span class="en">About</span><span class="fa">درباره من</span></a>
+        <a href="#contact"><span class="en">Contact</span><span class="fa">تماس</span></a>
+      </nav>
+      <div class="languages" dir="ltr" role="group" aria-label="Language" data-label="Language|زبان">
+        <button type="button" lang="en" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" lang="fa" data-lang="fa" aria-label="فارسی" aria-pressed="false">FA</button>
+      </div>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu" data-label="Menu|منو"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline"><span class="en">Software lives<br>in your pocket<i class="stop" aria-hidden="true"></i></span><span class="fa">دنیایی از کد،<br>توی جیب تو<i class="stop" aria-hidden="true"></i></span></h1>
+        <div class="byline">
+          <p class="name"><span class="en">Mohammad Mahdi Aghaei</span><span class="fa">محمدمهدی آقائی</span></p>
+          <p><span class="en">Android &amp; Cross-Platform Developer</span><span class="fa">توسعه‌دهنده اندروید و اپلیکیشن‌های چندپلتفرمی</span></p>
+        </div>
+        <a class="explore" href="#work"><span class="en">Explore my work</span><span class="fa">پروژه‌های من</span></a>
+      </div>
+
+      <div class="lab" dir="ltr" role="group" aria-label="Pocket Lab project browser" data-label="Pocket Lab project browser|مرور پروژه‌ها با پاکت لب">
+        <div class="instrument" data-active="kotlib">
+          <div class="casing" aria-hidden="true"></div>
+          <div class="screen">
+            <div class="folders" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="display" aria-live="polite" aria-atomic="true">
+              <a class="preview" data-case="kotlib" href="https://github.com/Kotlib-io/Kotlib" aria-label="View Kotlib" data-label="View Kotlib|مشاهدهٔ پروژهٔ کات‌لیب">
+                <b>Kotlib</b><span>Kotlin Multiplatform</span><i class="art kotlib" aria-hidden="true"></i>
+              </a>
+              <a class="preview" data-case="lumio" href="https://github.com/mmdpuff/LUMIO" aria-label="View LUMIO" data-label="View LUMIO|مشاهدهٔ پروژهٔ لومیو" hidden>
+                <b>Lumio</b><span>Android + BLE</span><i class="art lumio" aria-hidden="true"></i>
+              </a>
+              <a class="preview" data-case="course" href="https://github.com/mmdpuff/online-course" aria-label="View Online Course" data-label="View Online Course|مشاهدهٔ پروژهٔ آموزش آنلاین" hidden>
+                <b>Online Course</b><span>Flutter + Dart</span><i class="art course" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+          <div class="keys" role="group" aria-label="Select a project" data-label="Select a project|انتخاب پروژه">
+            <button type="button" data-key="kotlib" aria-pressed="true">Kotlib</button>
+            <button type="button" data-key="lumio" aria-pressed="false">Lumio</button>
+            <button type="button" data-key="course" aria-pressed="false">Online<br>Course</button>
+          </div>
+        </div>
+        <div class="callout browse" aria-hidden="true"><span class="en">Project<br>browser</span><span class="fa" dir="rtl">نمایش<br>پروژه</span></div>
+        <div class="callout switch" aria-hidden="true"><span class="en">Project<br>selector</span><span class="fa" dir="rtl">انتخاب<br>پروژه</span></div>
+      </div>
+    </section>
+
+    <section class="work wrap" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading"><span class="en">Selected work</span><span class="fa">پروژه‌های منتخب</span></h2>
+      <div class="picks">
+        <a class="pick" href="https://github.com/Kotlib-io/Kotlib" data-case="kotlib">
+          <div class="pick-copy"><h3 dir="ltr">Kotlib</h3><span dir="ltr">Kotlin Multiplatform</span></div>
+          <i class="art kotlib" aria-hidden="true"></i>
+        </a>
+        <a class="pick" href="https://github.com/mmdpuff/LUMIO" data-case="lumio">
+          <div class="pick-copy"><h3 dir="ltr">Lumio</h3><span dir="ltr">Android + BLE</span></div>
+          <i class="art lumio" aria-hidden="true"></i>
+        </a>
+        <a class="pick" href="https://github.com/mmdpuff/online-course" data-case="course">
+          <div class="pick-copy"><h3 dir="ltr">Online <br>Course</h3><span dir="ltr">Flutter + Dart</span></div>
+          <i class="art course" aria-hidden="true"></i>
+        </a>
+      </div>
+      <div class="more split">
+        <h3 class="minor"><span class="en">More projects</span><span class="fa">پروژه‌های دیگر</span></h3>
+        <div class="index-list">
+          <a data-case="data" href="https://github.com/Kotlib-io/kotlib-data"><strong dir="ltr">Kotlib Data</strong><span class="en">Bilingual library catalog</span><span class="fa">کاتالوگ دوزبانهٔ کتابخانه‌ها</span><i class="plus" aria-hidden="true"></i></a>
+          <a data-case="pixel" href="https://github.com/mmdpuff/PixelLink"><strong dir="ltr">PixelLink</strong><span class="en">Wireless OLED display</span><span class="fa">نمایشگر بی‌سیم OLED</span><i class="plus" aria-hidden="true"></i></a>
+          <a data-case="penny" href="https://github.com/mmdpuff/Pennyflow"><strong dir="ltr">Pennyflow</strong><span class="en">Personal finance prototype</span><span class="fa">نمونهٔ اولیهٔ مدیریت مالی</span><i class="plus" aria-hidden="true"></i></a>
+          <a data-case="miras" href="https://github.com/mmdpuff/miras_webpage"><strong dir="ltr">Miras</strong><span class="en">Price list story maker</span><span class="fa">استوری‌ساز قیمت روز</span><i class="plus" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about wrap split" aria-labelledby="about-heading">
+      <div class="about-title">
+        <h2 id="about-heading"><span class="en">About me</span><span class="fa">دربارهٔ من</span></h2>
+        <div class="mark" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+      <div class="about-body">
+        <div class="profile">
+          <p class="lead en">I’m Mohammad, a mobile developer in Mashhad, Iran. I design interfaces and build apps with Kotlin, Jetpack Compose and Flutter.</p>
+          <p class="lead fa">من محمدمهدی‌ام، توسعه‌دهندهٔ موبایل از مشهد. رابط کاربری طراحی می‌کنم و با کاتلین، جت‌پک کامپوز و فلاتر اپلیکیشن می‌سازم.</p>
+          <p class="en">I like following a tap all the way through an app. In Kotlib, that means thinking about how code and Persian text sit together on a screen. In LUMIO, it means sending a Bluetooth command that lights up an LED on an ESP32.</p>
+          <p class="fa">برام جالبه که بعد از یک لمس ساده، چه اتفاقی توی اپ می‌افته. در کات‌لیب، روی خوانایی کد در کنار متن فارسی کار کردم. در لومیو، با یک لمس، فرمانی از طریق بلوتوث به برد ESP32 می‌رسه و چراغش روشن می‌شه.</p>
+        </div>
+        <section class="notes">
+          <h3 class="minor"><span class="en">Tools &amp; approach</span><span class="fa">ابزارها و شیوهٔ کار</span></h3>
+          <dl class="facts">
+            <div><dt><span class="en">Android</span><span class="fa">اندروید</span></dt><dd dir="ltr">Kotlin, Jetpack Compose, Material 3, Navigation, Room</dd></div>
+            <div><dt><span class="en">Cross-platform</span><span class="fa">چندپلتفرمی</span></dt><dd dir="ltr">Kotlin Multiplatform, Compose Multiplatform, Flutter, Dart, GetX</dd></div>
+            <div><dt><span class="en">Architecture</span><span class="fa">معماری</span></dt><dd dir="ltr">MVVM, UDF, repositories, coroutines, Flow, StateFlow</dd></div>
+            <div><dt><span class="en">Data &amp; APIs</span><span class="fa">داده و شبکه</span></dt><dd dir="ltr">Retrofit, Ktor, REST, SQL, Kotlinx Serialization</dd></div>
+            <div><dt><span class="en">Design &amp; delivery</span><span class="fa">طراحی و توسعه</span></dt><dd><span class="en">Figma, UI animation, app testing, Git, GitHub Actions</span><span class="fa">فیگما، انیمیشن رابط کاربری، تست اپ، گیت و GitHub Actions</span></dd></div>
+          </dl>
+        </section>
+        <section class="notes">
+          <h3 class="minor"><span class="en">Education &amp; awards</span><span class="fa">تحصیلات و افتخارات</span></h3>
+          <p class="education en">I’m studying for an associate degree in computer software at Montazeri Technical College in Mashhad.</p>
+          <p class="education fa">دانشجوی کاردانی نرم‌افزار کامپیوتر در دانشکدهٔ شهید منتظری مشهد هستم. برنامه‌نویسی رو از سال ۱۴۰۲ شروع کردم.</p>
+          <dl class="facts awards">
+            <div><dt><span class="en">Rank 103</span><span class="fa">رتبهٔ ۱۰۳</span></dt><dd><span class="en">Technical college entrance exam, Iran</span><span class="fa">کنکور فنی، ۱۴۰۴</span></dd></div>
+            <div><dt><span class="en">2nd place</span><span class="fa">مقام دوم</span></dt><dd><span class="en">Provincial computer skills olympiad for vocational students</span><span class="fa">المپیاد استانی شایستگی‌محور هنرجویان کامپیوتر</span></dd></div>
+            <div><dt><span class="en">4th place</span><span class="fa">مقام چهارم</span></dt><dd><span class="en">Artificial intelligence competition</span><span class="fa">مسابقهٔ هوش مصنوعی</span></dd></div>
+          </dl>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <h2><span class="en">Get in touch</span><span class="fa">در تماس باشیم</span><i class="stop" aria-hidden="true"></i></h2>
+      <div class="mail-line">
+        <a class="email" dir="ltr" href="mailto:aghaei.developer@gmail.com">aghaei.developer@gmail.com</a>
+        <button type="button" class="copy" aria-label="Copy email address" data-label="Copy email address|کپی آدرس ایمیل"><i aria-hidden="true"></i></button>
+        <span role="status" id="copy-status"></span>
+      </div>
+      <div class="base">
+        <a class="brand" dir="ltr" href="#top" aria-label="mmdpuff">mmdpuff<i aria-hidden="true"></i></a>
+        <div class="links" dir="ltr">
+          <a href="https://github.com/mmdpuff">GitHub</a>
+          <a href="https://www.linkedin.com/in/mmdaghaei/">LinkedIn</a>
+          <a href="https://t.me/MhmdAghaei">Telegram</a>
+        </div>
+        <a class="top-link" href="#top"><span class="en">Back to top</span><span class="fa">بازگشت به بالا</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="case-view" aria-labelledby="case-name">
+    <div class="sheet">
+      <header class="sheet-head">
+        <span class="category" id="case-type"></span>
+        <button class="close" type="button" aria-label="Close project" data-label="Close project|بستن پروژه" autofocus><i class="plus" aria-hidden="true"></i></button>
+      </header>
+      <div class="sheet-content">
+        <div class="case-hero">
+          <h2 id="case-name" dir="ltr"></h2>
+          <i class="art" id="case-art" aria-hidden="true"></i>
+        </div>
+        <p class="case-summary"></p>
+        <h3><span class="en">My part</span><span class="fa">نقش من</span></h3>
+        <p class="case-role"></p>
+        <h3><span class="en">How it works</span><span class="fa">روش پیاده‌سازی</span></h3>
+        <p class="case-notes"></p>
+        <div class="case-refs"></div>
+        <div class="case-tools" dir="ltr"></div>
+        <div class="case-actions">
+          <a id="source" href="https://github.com/mmdpuff"><span class="en">View on GitHub</span><span class="fa">مشاهده در گیت‌هاب</span></a>
+          <button type="button" id="next-project"><span class="en">Next project</span><span class="fa">پروژهٔ بعدی</span></button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
